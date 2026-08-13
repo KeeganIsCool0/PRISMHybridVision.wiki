@@ -1,1 +1,1 @@
-Welcome to the PRISMHybridVision wiki!
+Welcome to the PRISM Hybrid Vision recording consolewiki!
